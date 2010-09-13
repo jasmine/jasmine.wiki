@@ -1,0 +1,20 @@
+describe("Person", function() {
+  var person;
+
+  before(function() {
+    person = new Person();
+  });
+
+  when(/gender is male/, function() { person.gender = 'm'; });
+  when(/gender is female/, function() { person.gender = 'm'; });
+
+  when(/age is adult/, function() { person.isAdult = true; });
+  when(/age is child/, function() { person.gender = 'm'; });
+
+  it("has an honorific appropriate to its age and gender", function() {
+    when("gender is male and age is adult", function() { expect(person.honorific).toEqual("Mr."); });
+    when("gender is female and age is adult", function() { expect(person.honorific).toEqual("Ms."); });
+    when("gender is male and age is child", function() { expect(person.honorific).toEqual("Master"); });
+    when("gender is female and age is child", function() { expect(person.honorific).toEqual("Miss"); });
+  });
+});
