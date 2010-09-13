@@ -1,6 +1,6 @@
 Release 0.11.0
 
-* The version number has been removed from the generated single-file /lib/jasmine.js. We're now uploading this file, with the version number in the filename, to github's Downloads page.
+* The version number has been removed from the generated single-file /lib/jasmine.js. We're also now uploading this file, with the version number in the filename, to github's Downloads page.
 * Old-style matchers (those using this.report(), from before 0.10.x) are no longer supported. See the README for instructions on writing new-style matchers.
 * *jasmine.log* pretty-prints its parameters to the spec's output.
 * Jasmine no longer depends on 'window'
