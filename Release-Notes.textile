@@ -15,3 +15,6 @@ h4. Bugs fixed:
 * Specs with duplicate names confused TrivialReporter output.
 * Errors in describe functions caused later tests to be weirdly nested.
 * Nested specs weren't reported properly by the JsApiReporter.
+
+h4. Known issues:
+* If you turn on the mock clock, you'll get a spurious log message at the end of your spec.
