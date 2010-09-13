@@ -1,3 +1,14 @@
+h2. Release 0.11.1 — June 25, 2010
+
+h3. Jasmine Core
+
+h4. Features
+* Jasmine no longer logs "Jasmine Running..." messages to the log by default. This can be enabled in runner.html by adding '      trivialReporter.logRunningSpecs = true;'
+* The wasCalled, wasCalledWith, wasNotCalled and wasNotCalledWith matchers have been deprecated. The new matchers #toHaveBeenCalled and #toHaveBeenCalledWith have been added. You can use the #not method to to achieve the 'wasNot' expectation. (e.g. #not.toHaveBeenCalled)
+
+h4. Notables
+* A barebones version of Jasmine is now available on http://pivotal.github.com/jasmine
+
 h2. Release 0.11.0 — June 23, 2010
 
 h3. Jasmine Core
