@@ -1,1 +1,5 @@
 Welcome to the jasmine wiki!
+
+in the readme
+ var callback = Jasmine.createSpy();
+ should be "jasmine" lower case 
