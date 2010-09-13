@@ -1,3 +1,4 @@
+<pre>
 describe("Person", function() {
   var person;
 
@@ -18,3 +19,4 @@ describe("Person", function() {
     when("gender is female and age is child", function() { expect(person.honorific).toEqual("Miss"); });
   });
 });
+</pre>
