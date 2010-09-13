@@ -1,0 +1,10 @@
+Release 0.11.0
+
+* Old-style matchers (those using this.report(), from before 0.10.x) are no longer supported. See the README for instructions on writing new-style matchers.
+* *jasmine.log* pretty-prints its parameters to the spec's output.
+* Jasmine no longer depends on 'window'
+* HTML runner should show number of passes/fails by spec, not expectation
+* Bugs fixed:
+** If multiple beforeEach blocks were declared, they were executed in reverse order.
+** Specs with duplicate names confused TrivialReporter output.
+** Errors in describe functions caused later tests to be weirdly nested.
