@@ -9,10 +9,10 @@ describe("Person", function() {
   });
 
   when(/gender is male/, function() { person.gender = 'm'; });
-  when(/gender is female/, function() { person.gender = 'm'; });
+  when(/gender is female/, function() { person.gender = 'f'; });
 
   when(/age is adult/, function() { person.isAdult = true; });
-  when(/age is child/, function() { person.gender = 'm'; });
+  when(/age is child/, function() { person.isAdult = false; });
 
   it("has an honorific appropriate to its age and gender", function() {
     when("gender is male and age is adult", function() { expect(person.honorific).toEqual("Mr."); });
