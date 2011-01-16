@@ -1,3 +1,5 @@
+# Why Another JavaScript TDD BDD Framework?
+
 There are some great JavaScript testing frameworks out there already, so why did we write another?
 
 None of the existing frameworks quite worked the way we wanted. Many only work from within a browser. Most don't support testing asynchronous code like event callbacks. Some have syntax that's hard for JS developers or IDEs to understand.
