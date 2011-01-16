@@ -16,7 +16,7 @@ What's Here:
 * Jasmine Documentation
   * [[User Guide]]
   * [[Why Another JavaScript Testing Framework? | Background]]
-  * [[Suites and Specs]]
+  * [[Suites and specs]]
   * [[Matchers]]
   * [[Before and After]]
   * [[Spies]]
