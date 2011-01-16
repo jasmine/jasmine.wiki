@@ -33,25 +33,25 @@
 ## Jasmine Core
 
 ## Features
-*  `waitsFor()</code> arguments can now be specified in any order. Timeout and message are optional.
-*  The default `waitsFor()</code> timeout period is now specified in `env.defaultTimeoutInterval</code>; the default value is 5 seconds.
+*  `waitsFor()` arguments can now be specified in any order. Timeout and message are optional.
+*  The default `waitsFor()` timeout period is now specified in `env.defaultTimeoutInterval`; the default value is 5 seconds.
 *  Added link to jasmine site from html runner.
 *  Added license file to standalone distribution.
 *  New friendly version number.
 
 
 ## Bugs fixed
-*  `waitsFor()</code> hanged forever if latch function never returned true.
-*  The `not.toThrow()</code> matcher threw an exception when used with no args.
-*  The `toThrow()</code> matcher, when inverted, gave misleading failure messages.
+*  `waitsFor()` hanged forever if latch function never returned true.
+*  The `not.toThrow()` matcher threw an exception when used with no args.
+*  The `toThrow()` matcher, when inverted, gave misleading failure messages.
 *  Spy matchers, when inverted, gave misleading failure messages.
 
 
 ## Deprecations
-*  Deprecated `waits()</code> block in favor of `waitsFor()</code>; `waits()</code> will be removed in a future release.
-*  Deprecated `toNotBe()</code>, `toNotEqual()</code>, `toNotMatch()</code>, and `toNotContain()</code> matchers; they will be removed in a future release.
+*  Deprecated `waits()` block in favor of `waitsFor()`; `waits()` will be removed in a future release.
+*  Deprecated `toNotBe()`, `toNotEqual()`, `toNotMatch()`, and `toNotContain()` matchers; they will be removed in a future release.
 *  Console X was removed from the distribution as it was no longer used.
-*  To give us some flexibility for future features, wrapped matcher functions now return `undefined</code> (they previously returned `true</code> or `false</code>, but this was undocumented).
+*  To give us some flexibility for future features, wrapped matcher functions now return `undefined` (they previously returned `true` or `false`, but this was undocumented).
 
 
 ## Jasmine Gem
