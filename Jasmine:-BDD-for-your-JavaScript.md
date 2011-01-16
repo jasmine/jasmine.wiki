@@ -15,7 +15,7 @@ What's Here:
 * [[Release Notes]]
 * Jasmine Documentation
   * [[User Guide]]
-  * [[Background]]
+  * [[Background | Why Another JavaScript Testing Framework?]]
   * [[Suites and Specs]]
   * [[Matchers]]
   * [[Before and After]]
