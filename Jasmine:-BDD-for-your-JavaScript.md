@@ -27,10 +27,10 @@ What's Here:
   * [[Node.js]]
   * [[JSTestDriver]]
   * [[Java (with Maven)]]
-[[API Documentation]]
-[[Contributor Guide]]
-[[Related Projects]]
-[[Who's Using Jasmine]]
+* [[API Documentation]]
+* [[Contributor Guide]]
+* [[Related Projects]]
+* [[Who's Using Jasmine]]
 
 ## Support
 
