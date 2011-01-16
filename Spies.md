@@ -1,10 +1,3 @@
----
-  layout: default
-  title: Spies
----
-
-## Spies
-
 Jasmine integrates 'spies' that permit many spying, mocking, and faking behaviors.
 
 Here are a few examples:
