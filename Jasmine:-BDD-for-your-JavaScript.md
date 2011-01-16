@@ -13,7 +13,7 @@ What's Here:
 * [[Welcome]]
 * [[Download]]
 * [[Release Notes]]
-* [[Jasmine Documentation]]
+* Jasmine Documentation
   * [[User Guide]]
   * [[Background]]
   * [[Suites and Specs]]
