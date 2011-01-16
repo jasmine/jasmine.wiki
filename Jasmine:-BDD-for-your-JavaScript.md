@@ -9,12 +9,11 @@ describe("Jasmine", function() {
 });
 ```
 What's Here:
+
 * [[Welcome]]
 * [[Download]]
 * [[Release Notes]]
 * [[Jasmine Documentation]]
-
-
   * [[User Guide]]
   * [[Background]]
   * [[Suites and Specs]]
