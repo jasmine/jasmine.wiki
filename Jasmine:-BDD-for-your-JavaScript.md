@@ -8,15 +8,29 @@ describe("Jasmine", function() {
   });
 });
 ```
-## Adding Jasmine to your Rails project
-
-```sh
-$ gem install jasmine
-$ script/generate jasmine
-$ rake spec
-```
-Jasmine can be run on a static web page, in your continuous integration environment, or with [node.js](http://nodejs.org).
-See more in the documentation. 
+What's Here:
+* [[Welcome]]
+* [[Download]]
+* [[Release Notes]]
+* [[Jasmine Documentation]]
+  * [[User Guide]]
+  * [[Background]]
+  * [[Suites and Specs]]
+  * [[Matchers]]
+  * [[Before and After]]
+  * [[Spies]]
+  * [[Asynchronous Specs]]
+* How to use Jasmine with:
+  * [[A simple project]]
+  * [[A Ruby project]]
+  * [[A Rails project]] 
+  * [[Node.js]]
+  * [[JSTestDriver]]
+  * [[Java (with Maven)]]
+[[API Documentation]]
+[[Contributor Guide]]
+[[Related Projects]]
+[[Who's Using Jasmine]]
 
 ## Support
 
