@@ -29,7 +29,7 @@ What's Here:
   * [[JSTestDriver]]
   * [[Java (with Maven)]]
 * [[API Documentation]]
-* [[Contributor Guide]]
+* [[Contributor's Guide]]
 * [[Related Projects]]
 * [[Who's Using Jasmine]]
 
