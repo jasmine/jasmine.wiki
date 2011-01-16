@@ -1,5 +1,3 @@
-## Expectation Matchers
-
 Jasmine has several built-in matchers.  Here are a few:
 
 >`expect(x).toEqual(y);` compares objects or primitives `x` and `y` and passes if they are equivalent
