@@ -1,4 +1,4 @@
-## `beforeEach`
+## beforeEach
 
 A suite can have a `beforeEach()` declaration. It takes a function that is run before each spec. For example:
 
@@ -36,7 +36,7 @@ describe('some suite', function () {
 });
 ```
 
-## `afterEach`
+## afterEach
 
 Similarly, there is an `afterEach()` declaration.  It takes a function that is run after each spec. For example:
 
