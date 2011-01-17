@@ -11,9 +11,7 @@ describe("Jasmine", function() {
 });
 ```
 What's Here:
-
-* [[Welcome]]
-* [[Download]]
+* Download
 * [[Release Notes]]
 * Jasmine Documentation
   * [[User Guide]]
@@ -30,7 +28,7 @@ What's Here:
   * [Node.js](https://github.com/mhevery/jasmine-node)
   * [JSTestDriver](https://github.com/ibolmo/jasmine-jstd-adapter)
   * [Java (with Maven)](https://github.com/searls/jasmine-maven-plugin)
-* [[API Documentation]]
+* API Documentation
 * [[Contributor's Guide]]
 * [[Related Projects]]
 * [[Who's Using Jasmine]]
