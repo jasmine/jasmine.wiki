@@ -1,4 +1,6 @@
-# Jasmine: BDD for your JavaScript
+[[http://pivotal.github.com/jasmine/images/jasmine_logo.png]]
+
+## BDD for your JavaScript
 
 Jasmine is a behavior-driven development framework for testing your JavaScript code. It does not depend on any other
 JavaScript frameworks. It does not require a DOM. And it has a clean, obvious syntax so that you can easily write tests.
@@ -43,3 +45,6 @@ __Current Build Status:__ [Jasmine at Pivotal Labs CI](http://ci.pivotallabs.com
 __Report bugs__ at [GitHub](http://github.com/pivotal/jasmine/issues)<br/>
 __Project Backlog:__ [Jasmine on Pivotal Tracker](http://www.pivotaltracker.com/projects/10606)<br/>
 __Twitter:__ <img src="http://twitter-badges.s3.amazonaws.com/t_mini-c.png" alt=""/>[@JasmineBDD](http://twitter.com/JasmineBDD)<br/>  
+
+----
+powered by [[http://pivotal.github.com/jasmine/images/pivotal_logo.gif]]
