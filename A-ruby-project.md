@@ -9,4 +9,11 @@ $ gem install jasmine
 $ jasmine init
 $ rake jasmine:ci
 ```
+If your Ruby project is using [Bundler](http://gembundler.com), feel free to add
+
+```ruby
+gem 'jasmine
+```
+to your `Gemfile`.
+
 Find out more at [[Using the Jasmine Gem]]
