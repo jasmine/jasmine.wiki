@@ -29,7 +29,7 @@ What's Here:
   * [[A Rails project]] 
   * [Node.js](https://github.com/mhevery/jasmine-node)
   * [JSTestDriver](https://github.com/ibolmo/jasmine-jstd-adapter)
-  * [[Java (with Maven)]]
+  * [Java (with Maven)](https://github.com/searls/jasmine-maven-plugin)
 * [[API Documentation]]
 * [[Contributor's Guide]]
 * [[Related Projects]]
