@@ -27,8 +27,8 @@ What's Here:
   * [[A simple project]]
   * [[A Ruby project]]
   * [[A Rails project]] 
-  * [[Node.js]]
-  * [[JSTestDriver]]
+  * [Node.js](https://github.com/mhevery/jasmine-node)
+  * [JSTestDriver](https://github.com/ibolmo/jasmine-jstd-adapter)
   * [[Java (with Maven)]]
 * [[API Documentation]]
 * [[Contributor's Guide]]
