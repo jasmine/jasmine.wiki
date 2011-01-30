@@ -41,7 +41,7 @@ The Suite name is typically the name of a class or other applicaton component, a
 
 Suites are executed in the order in which `describe()` calls are made, usually in the order in which their script files are included.  Additionally, specs within a suite share a functional scope.  So you may declare variables inside a describe block and they are accessible from within your specs.  For example:
 
-```javasscript
+```javascript
 describe('Calculator', function () {
   var counter = 0
 
