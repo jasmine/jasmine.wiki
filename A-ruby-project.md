@@ -12,7 +12,7 @@ $ rake jasmine:ci
 If your Ruby project is using [Bundler](http://gembundler.com), feel free to add
 
 ```ruby
-gem 'jasmine
+gem 'jasmine'
 ```
 to your `Gemfile`.
 
