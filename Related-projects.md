@@ -46,3 +46,6 @@
 
 [vim snippets](http://www.vim.org/scripts/script.php?script_id=3249)
 > A set of Vim snipMate snippets for Jasmine
+
+[vim plugin](https://github.com/claco/jasmine.vim)
+> Plugin for vim to combine snippets, fileType, javascript+jasmine syntax and eventually running specs.
