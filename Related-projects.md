@@ -49,3 +49,6 @@
 
 [vim plugin](https://github.com/claco/jasmine.vim)
 > Plugin for vim to combine snippets, fileType, javascript+jasmine syntax and eventually running specs.
+
+[jasmine-sinon](https://github.com/froots/jasmine-sinon)
+> Plugin providing custom matchers for the [Sinon.JS](http://sinonjs.org/) spying, stubbing and mocking library.
