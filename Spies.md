@@ -61,7 +61,7 @@ var Klass.prototype.asyncMethod = function (callback) {
 
 ...
 
-it('should test async call') {
+it('should test async call', function () {
   spyOn(Klass, 'asyncMethod');
   var callback = jasmine.createSpy();
 
