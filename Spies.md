@@ -1,4 +1,4 @@
-Jasmine integrates 'spies' that permit many spying, mocking, and faking behaviors.
+Jasmine integrates 'spies' that permit many spying, mocking, and faking behaviors. A 'spy' replaces the function it is spying on.
 
 Here are a few examples:
 
