@@ -3,7 +3,7 @@ We welcome your contributions - Thanks for helping make Jasmine a better project
 ## Jasmine Core
 ### Development Environment
 
-Jasmine Core relies on Ruby for executing the test suite and building the project for release. The spec suite runs in any major, modern browser (Firefox, Safari, Chrome, and yes various IE's) and in Node.js.
+Jasmine Core relies on Ruby for executing the test suite and building the project for release. The spec suite runs in any major, modern browser (Firefox, Safari, Chrome, and yes various IE's) and in [Node.js](http://nodejs.org). While you probably have browsers installed, you want to make sure that Ruby and Node are present.
 
 ### How to Develop for Jasmine Core
 
