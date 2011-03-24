@@ -32,7 +32,7 @@ describe('Calculator', function () {
   ...
   });
 
-  it('has multiply some numbers', function () {
+  it('can multiply some numbers', function () {
   ...
   });
 });
@@ -47,12 +47,12 @@ describe('Calculator', function () {
 
   it('can add a number', function () {
     counter = counter + 2;   // counter was 0 before
-    expect(bar).toEqual(2);
+    expect(counter).toEqual(2);
   });
 
   it('can multiply a number', function () {
     counter = counter * 5;   // counter was 2 before
-    expect(bar).toEqual(10);
+    expect(counter).toEqual(10);
   });
 });
 ```
