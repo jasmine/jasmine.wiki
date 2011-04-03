@@ -110,7 +110,7 @@ What's happening here?
 `waits()` allows you to pause the spec for a fixed period of time, in order to give your code the opportunity to perform
 some other operation. But what if you don't know exactly how long you need to wait?
 
-#### `waitsFor(function, optional message, optional timeout)`
+## waitsFor(function, optional message, optional timeout)
 
 `waitsFor()` provides a better interface for pausing your spec until some other work has completed. Jasmine will wait until
 the provided function returns `true` before continuing with the next block. This may mean waiting an arbitrary period of
