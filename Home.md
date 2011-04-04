@@ -47,4 +47,4 @@ __Project Backlog:__ [Jasmine on Pivotal Tracker](http://www.pivotaltracker.com/
 __Twitter:__ <img src="http://twitter-badges.s3.amazonaws.com/t_mini-c.png" alt=""/>[@JasmineBDD](http://twitter.com/JasmineBDD)<br/>  
 
 ----
-powered by [[http://pivotal.github.com/jasmine/images/pivotal_logo.gif]][[https://bitbucket.org/briangenisio/actionlinq/raw/2845dc0abbce/Assets/sponsored_by.png]]
+powered by [[http://pivotal.github.com/jasmine/images/pivotal_logo.gif]]
