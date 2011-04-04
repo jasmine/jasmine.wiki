@@ -79,7 +79,7 @@ Improved uploader tool for Wikimedia Commons.
 | **source**: [http://svn.wikimedia.org/svnroot/mediawiki/trunk/extensions/UploadWizard/test/](http://svn.wikimedia.org/svnroot/mediawiki/trunk/extensions/UploadWizard/test/)
 
 
-## Nokia OVI.maps API
+## Nokia OVI maps API
 
 We are using Jasmine for basic unit testing our API.
 **web**: [http://api.maps.ovi.com/](http:/api.maps.ovi.com/)
