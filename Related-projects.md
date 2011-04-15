@@ -52,3 +52,6 @@
 
 [jasmine-sinon](https://github.com/froots/jasmine-sinon)
 > Plugin providing custom matchers for the [Sinon.JS](http://sinonjs.org/) spying, stubbing and mocking library.
+
+[jasmine-headless-webkit](https://github.com/johnbintz/jasmine-headless-webkit)
+> Run Jasmine tests headless in a QtWebKit widget.
