@@ -55,7 +55,7 @@ Spies can be very useful for testing AJAX or other asynchronous behaviors that t
 var Klass = function () {
 };
 
-var Klass.prototype.asyncMethod = function (callback) {
+var Klass.asyncMethod = function (callback) {
   someAsyncCall(callback);
 };
 
