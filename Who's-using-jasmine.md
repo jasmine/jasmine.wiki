@@ -83,3 +83,9 @@ Improved uploader tool for Wikimedia Commons.
 
 We are using Jasmine for basic unit testing our API.
 **web**: [http://api.maps.ovi.com/](http:/api.maps.ovi.com/)
+
+## Trollbrigde Armours
+
+A javascript/svg game created during an 48hrs hacking contest with enough time to write ~90 specs to ensure the various actors of the game behave accordingly.
+
+**web**: [http://trollbridge-armours.ananasblau.com/](http://trollbridge-armours.ananasblau.com/) **source**: [https://github.com/TomK32/Trollbridge-Armours](https://github.com/TomK32/Trollbridge-Armours)
