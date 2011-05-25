@@ -120,7 +120,7 @@ time, or you may specify a maxiumum period in milliseconds before timing out:
 describe('Spreadsheet', function() {
   it('should calculate the total asynchronously', function () {
     var spreadsheet = new Spreadsheet();
-    spreadsheet.fillWith(lotsOfFixureDataValues());
+    spreadsheet.fillWith(lotsOfFixtureDataValues());
     spreadsheet.asynchronouslyCalculateTotal();
 
     waitsFor(function() {
