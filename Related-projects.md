@@ -18,7 +18,7 @@
 > jasmine-jquery provides extensions for Jasmine to support the jQuery framework and an API for handling HTML fixtures in your specs.
 
 [EnvJasmine](https://github.com/trevmex/EnvJasmine)
-> A headless, self-contained tool for running jasmine tests on the command line, in Maven, Rails, or anything else.
+> A headless, self-contained tool for running jasmine tests on the command line, in Maven, Rails, or anything else. Tested and working in Windows, Mac, Solaris, and Linux.
 
 [EnvJasmine-Maven-Example](https://github.com/trevmex/EnvJasmine-Maven-Example)
 > An example of how to use EnvJasmine in a Maven build process.
