@@ -89,3 +89,7 @@ We are using Jasmine for basic unit testing our API.
 A javascript/svg game created during an 48hrs hacking contest with enough time to write ~90 specs to ensure the various actors of the game behave accordingly.
 
 **web**: [http://trollbridge-armours.ananasblau.com/](http://trollbridge-armours.ananasblau.com/) **source**: [https://github.com/TomK32/Trollbridge-Armours](https://github.com/TomK32/Trollbridge-Armours)
+
+## End to End JavaScript with Node.js and HTML5 by Sal Mangano
+
+A new O'Reilly book in the works that demonstrates the construction of a multi-player poker game entirely in JavaScript and HTML5. Jasmine is used throughout as both a specification language and unit testing framework. 
