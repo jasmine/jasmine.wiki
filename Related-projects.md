@@ -69,3 +69,6 @@
 
 [jasmine-headless-webkit](https://github.com/johnbintz/jasmine-headless-webkit)
 > Run Jasmine tests headless in a QtWebKit widget.
+
+[qasmine](http://github.com/tart/qasmine)
+> Qt application to run jasmine specs from command line for headless junkies.
