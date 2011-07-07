@@ -93,3 +93,9 @@ A javascript/svg game created during an 48hrs hacking contest with enough time t
 ## End to End JavaScript with Node.js and HTML5 by Sal Mangano
 
 A new O'Reilly book in the works that demonstrates the construction of a multi-player poker game entirely in JavaScript and HTML5. Jasmine is used throughout as both a specification language and unit testing framework. 
+
+## Javascript Koans
+
+An interactive demo for learning javascript by fixing failing tests. We needed something easy for novice programmers to get up and running with so having a web based runner was the ideal. Having a decent stack trace information was also essential. Finally, being able to customize the look of the runner for the purposes of the tutorial was a really nice added bonus!
+
+https://github.com/mrdavidlaing/javascript-koans
