@@ -31,7 +31,7 @@ What's Here:
   * [[A Rails project]] 
   * [Node.js](https://github.com/mhevery/jasmine-node)
   * [JSTestDriver](https://github.com/ibolmo/jasmine-jstd-adapter)
-  * [Java (with Maven)](https://github.com/searls/jasmine-maven-plugin)
+  * [Java (with Maven)](http://searls.github.com/jasmine-maven-plugin)
 * [API Documentation](http://pivotal.github.com/jasmine/jsdoc/index.html)
 * [[Contributor's Guide]]
 * [[Related Projects]]
