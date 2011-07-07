@@ -17,6 +17,7 @@ What's Here:
 
 * Download
 * [[Release Notes]]
+* [[Try Jasmine out in your browser|http://try-jasmine.heroku.com/]]
 * Jasmine Documentation
   * [[User Guide]]
   * [[Why Another JavaScript Testing Framework? | Background]]
