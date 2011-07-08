@@ -88,7 +88,7 @@ We are using Jasmine for basic unit testing our API.
 
 A javascript/svg game created during an 48hrs hacking contest with enough time to write ~90 specs to ensure the various actors of the game behave accordingly.
 
-**web**: [http://trollbridge-armours.ananasblau.com/](http://trollbridge-armours.ananasblau.com/) **source**: [https://github.com/TomK32/Trollbridge-Armours](https://github.com/TomK32/Trollbridge-Armours)
+**web**: [http://trollbridge-armours.ananasblau.com/](http://trollbridge-armours.ananasblau.com/) | **source**: [https://github.com/TomK32/Trollbridge-Armours](https://github.com/TomK32/Trollbridge-Armours)
 
 ## End to End JavaScript with Node.js and HTML5 by Sal Mangano
 
@@ -98,4 +98,4 @@ A new O'Reilly book in the works that demonstrates the construction of a multi-p
 
 An interactive demo for learning javascript by fixing failing tests. We needed something easy for novice programmers to get up and running with so having a web based runner was the ideal. Having a decent stack trace information was also essential. Finally, being able to customize the look of the runner for the purposes of the tutorial was a really nice added bonus!
 
-https://github.com/mrdavidlaing/javascript-koans
+**javascript**: [https://github.com/mrdavidlaing/javascript-koans](https://github.com/mrdavidlaing/javascript-koans) | **jquery** [https://github.com/stevehorn/jquery-koans](https://github.com/stevehorn/jquery-koans) 
