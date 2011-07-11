@@ -30,6 +30,7 @@ What's Here:
   * [[A simple project]]
   * [[A Ruby project]]
   * [[A Rails project]] 
+  * [[Spider Monkey]]
   * [Node.js](https://github.com/mhevery/jasmine-node)
   * [JSTestDriver](https://github.com/ibolmo/jasmine-jstd-adapter)
   * [Java (with Maven)](http://searls.github.com/jasmine-maven-plugin)
