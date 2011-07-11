@@ -1,0 +1,22 @@
+# jasmine on Spider Monkey
+
+* downloaded a Env.js (http://www.envjs.com/).
+* create bootstrap file.
+
+>      // bootstrap.js
+>      load('/path/to/env.js');
+>      load('/path/to/jasmine.js');
+>      ...
+
+* Specs is implemented.
+
+>     // example.js
+>     load('/path/to/bootstrap.js');
+>     load('/path/to/Player.js');
+>     load('/path/to/PlayerSpec.js');
+>     
+>     jasmine.getEnv().addReporter(...);
+>     jasmine.getEnv().execute();
+
+(note)
+jasmine.TrivialReporter can not be used as the reporter class.
