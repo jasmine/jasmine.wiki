@@ -1,4 +1,4 @@
-# jasmine on Spider Monkey
+# jasmine on Spider Monkey (Memo)
 
 * downloaded a Env.js (http://www.envjs.com/).
 * create bootstrap file.
