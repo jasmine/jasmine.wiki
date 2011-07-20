@@ -72,3 +72,6 @@
 
 [qasmine](http://github.com/tart/qasmine)
 > Qt application to run jasmine specs from command line for headless junkies.
+
+[jasmine-haxe](https://github.com/rjanicek/jasmine-haxe)
+> haXe bindings for Jasmine.
