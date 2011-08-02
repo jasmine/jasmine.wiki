@@ -99,3 +99,9 @@ A new O'Reilly book in the works that demonstrates the construction of a multi-p
 An interactive demo for learning javascript by fixing failing tests. We needed something easy for novice programmers to get up and running with so having a web based runner was the ideal. Having a decent stack trace information was also essential. Finally, being able to customize the look of the runner for the purposes of the tutorial was a really nice added bonus!
 
 **javascript**: [https://github.com/mrdavidlaing/javascript-koans](https://github.com/mrdavidlaing/javascript-koans) | **jquery** [https://github.com/stevehorn/jquery-koans](https://github.com/stevehorn/jquery-koans) 
+
+## Flite
+
+Flite is a cloud-based ad platform that enables marketers to deliver ads people love. Our platform allows advertisers, agencies, and publishers to create, serve, and measure ads that are as dynamic as the Web.
+
+**web**: [http://www.flite.com] 
