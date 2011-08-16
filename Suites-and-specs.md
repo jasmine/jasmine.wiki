@@ -87,7 +87,7 @@ describe('some suite', function () {
 
   it('top-level describe', function () {
     expect(suiteWideFoo).toEqual(0);
-    expect(nestedSuiteBar).toEqual(undefined);
+    expect(nestedSuiteBar).toEqual(undefined); // Spec will fail with ReferenceError: nestedSuiteBar is not defined
   });
 });
 ```
