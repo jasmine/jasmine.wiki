@@ -75,3 +75,6 @@
 
 [jasmine-haxe](https://github.com/rjanicek/jasmine-haxe)
 > haXe bindings for Jasmine.
+
+[jasmine-flex](https://github.com/BrianGenisio/jasmine-flex)
+> A port of Jasmine to ActionScript for use in Flex/Flash applications.
