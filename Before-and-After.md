@@ -86,11 +86,18 @@ describe('some suite', function () {
 A spec may ask Jasmine to execute some code after the spec has finished running; the code will run whether the spec finishes successfully or not. Multiple after functions may be given.
 
 ```javascript
-describe('some suite', function () {
-  it(function () {
-    var originalTitle = window.title;
+describe('single-spec after functionality', function () {
+  var window = {
+    title: "old title"
+  }
+  it('should change the title back and forth', function () {    
+    var originalTitle = "old title";
     this.after(function() { window.title = originalTitle; });
-    MyWindow.setTitle("new value");
-    expect(window.title).toEqual("new value");
+    window.title = "new title";
+    expect(window.title).toEqual("new title");  
   });
+  it('should be the original title after running after', function() {    
+    expect(window.title).toEqual("old title");
+  });
+});
 ```
