@@ -87,17 +87,16 @@ A spec may ask Jasmine to execute some code after the spec has finished running;
 
 ```javascript
 describe('single-spec after functionality', function () {
-  var window = {
+  var myPage = {
     title: "old title"
   };
   it('should change the title back and forth', function () {    
-    var originalTitle = "old title";
-    this.after(function() { window.title = originalTitle; });
-    window.title = "new title";
-    expect(window.title).toEqual("new title");  
+    var originalTitle = myPage.title;
+    this.after(function() { myPage.title = originalTitle; });
+    myPage.title = "new title";
+    expect(myPage.title).toEqual("new title");  
   });
   it('should be the original title after running after', function() {    
-    expect(window.title).toEqual("old title");
+    expect(myPage.title).toEqual("old title");
   });
-});
 ```
