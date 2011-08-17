@@ -77,7 +77,7 @@ describe('some suite', function () {
 
   it('should be populated after', function () {
     expect(runnerWideFoo).toEqual(['suite', 'runner']);
-  };
+  });
 });
 ```
 
