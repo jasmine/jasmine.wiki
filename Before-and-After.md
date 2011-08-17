@@ -53,7 +53,7 @@ describe('some suite', function () {
 
   it('should equal 0 after', function () {
     expect(suiteWideFoo).toEqual(0);
-  };
+  });
 });
 ```
 
