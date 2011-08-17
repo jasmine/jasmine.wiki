@@ -89,7 +89,7 @@ A spec may ask Jasmine to execute some code after the spec has finished running;
 describe('single-spec after functionality', function () {
   var window = {
     title: "old title"
-  }
+  };
   it('should change the title back and forth', function () {    
     var originalTitle = "old title";
     this.after(function() { window.title = originalTitle; });
