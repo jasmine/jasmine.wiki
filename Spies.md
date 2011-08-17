@@ -18,7 +18,7 @@ Klass.prototype.methodWithCallback = function (callback) {
   return callback('foo');
 };
 
-...
+//...
 
 describe("spy behavior", function() {
   it('should spy on a static method of Klass', function() {
