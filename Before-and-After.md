@@ -42,7 +42,7 @@ Similarly, there is an `afterEach()` declaration.  It takes a function that is r
 
 ```javascript
 describe('some suite', function () {
-  var suiteWideFoo;
+  var suiteWideFoo =1;
   afterEach(function () {
     suiteWideFoo = 0;
   });
