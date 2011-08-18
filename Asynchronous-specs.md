@@ -67,7 +67,7 @@ it('should be a test', function () {
     var bar = 0
     bar++;
 
-    expect(foo).toEqual(2);
+    expect(this.foo).toEqual(2);
     expect(bar).toEqual(1);
   });
 });
