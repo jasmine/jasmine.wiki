@@ -14,8 +14,8 @@ Within your spec you will express expectations about the behavior of your applic
 
 ```javascript
 it('should increment a variable', function () {
-  var foo = 0;                  // set up the world
-  foo++;                         // call your application code
+  var foo = 0;            // set up the world
+  foo++;                  // call your application code
   expect(foo).toEqual(1); // passes because foo == 1
 });
 ```
