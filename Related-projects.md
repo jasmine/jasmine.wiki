@@ -78,3 +78,9 @@
 
 [jasmine-flex](https://github.com/BrianGenisio/jasmine-flex)
 > A port of Jasmine to ActionScript for use in Flex/Flash applications.
+
+[guard-jasmine](https://github.com/netzpirat/guard-jasmine)
+> Guard::Jasmine automatically tests your Jasmine specs when files are modified.
+
+[guard-jasmine-headless-webkit](https://github.com/guard/guard-jasmine-headless-webkit)
+> Use Guard with jasmine-headless-webkit.
