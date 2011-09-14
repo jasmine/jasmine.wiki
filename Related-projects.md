@@ -17,6 +17,9 @@
 [jasmine-jquery](http://github.com/velesin/jasmine-jquery)
 > jasmine-jquery provides extensions for Jasmine to support the jQuery framework and an API for handling HTML fixtures in your specs.
 
+[jasmine-prototype](http://github.com/bencates/jasmine-prototype)
+> jasmine-prototype is a rewrite of jasmine-jquery to support Prototype projects
+
 [EnvJasmine](https://github.com/trevmex/EnvJasmine)
 > A headless, self-contained tool for running jasmine tests on the command line, in Maven, Rails, or anything else. Tested and working in Windows, Mac, Solaris, and Linux.
 
