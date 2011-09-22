@@ -34,6 +34,7 @@ What's Here:
   * [Node.js](https://github.com/mhevery/jasmine-node)
   * [JSTestDriver](https://github.com/ibolmo/jasmine-jstd-adapter)
   * [Java (with Maven)](http://searls.github.com/jasmine-maven-plugin)
+  * [Django](https://github.com/Fandekasp/django-jasmine)
 * [API Documentation](http://pivotal.github.com/jasmine/jsdoc/index.html)
 * [[Contributor's Guide]]
 * [[Related Projects]]
