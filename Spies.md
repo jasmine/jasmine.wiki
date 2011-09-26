@@ -49,6 +49,39 @@ describe("spy behavior", function() {
 });
 ```
 
+Spies can be used to test constructor calls
+
+```javascript
+var namespace = { 
+  Klass : function (something) { 
+    this.something = something; 
+  }
+};
+
+describe('spy class constructor', function () {
+
+  it('should be possible', function () {
+    var k;
+
+    spyOn(namespace, 'Klass').andCallThrough();
+    k = new namespace.Klass();
+
+    expect(namespace.Klass).toHaveBeenCalled();
+    expect(k instanceof namespace.Klass).toBeTruthy();
+  });
+
+  it('should spy the constructor argument', function () {
+    var k;
+
+    spyOn(namespace, 'Klass').andCallThrough();
+    k = new namespace.Klass('some value');
+
+    expect(namespace.Klass).toHaveBeenCalledWith('some value');
+    expect(k.something).toBe('some value');
+  });
+});
+```
+
 Spies can be very useful for testing AJAX or other asynchronous behaviors that take callbacks by faking the method firing an async call.
 
 ```javascript
