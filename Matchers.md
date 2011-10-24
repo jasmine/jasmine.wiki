@@ -49,7 +49,9 @@ To add the matcher to your suite, call `this.addMatchers()` from within a `befor
 ```javascript
 beforeEach(function() {
   this.addMatchers({
-    toBeVisible: function() { return this.actual.isVisible(); }
+    toBeLessThan: function(expected) {
+      return this.actual < expected;
+    }
   });
 });
 ```
