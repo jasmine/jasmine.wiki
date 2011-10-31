@@ -17,7 +17,7 @@ What's Here:
 
 * [[Download|http://pivotal.github.com/jasmine/download.html]]
 * [[Release Notes]]
-* [[Try Jasmine out in your browser|http://try-jasmine.heroku.com/]]
+* [[Try Jasmine out in your browser|http://tryjasmine.com/]]
 * Jasmine Documentation
   * [[User Guide]]
   * [[Why Another JavaScript Testing Framework? | Background]]
