@@ -87,3 +87,6 @@
 
 [guard-jasmine-headless-webkit](https://github.com/guard/guard-jasmine-headless-webkit)
 > Use Guard with jasmine-headless-webkit.
+
+[js-imagediff](https://github.com/HumbleSoftware/js-imagediff)
+> JavaScript imagediff utility providing matchers for testing Canvas and other imagey objects.
