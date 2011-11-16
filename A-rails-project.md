@@ -26,4 +26,4 @@ $ bundle exec jasmine init
 
 Better Rails 3/RSpec 2 support is on master, but has not yet been released.
 
-Find out more at [[Using the Jasmine Gem]] TODO
+Find out more at [[Using the Jasmine Gem]] (TODO) or https://github.com/pivotal/jasmine-gem
