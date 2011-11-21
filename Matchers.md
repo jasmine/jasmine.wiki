@@ -22,7 +22,7 @@ Jasmine has several built-in matchers.  Here are a few:
 >
 >`expect(x).toBeGreaterThan(y);` passes if `x` is greater than `y`
 >
->`expect(fn).toThrow(e);` passes if function `fn` throws exception `e` when executed
+>`expect(function(){fn();}).toThrow(e);` passes if function `fn` throws exception `e` when executed
 
 _The old matchers `toNotEqual`, `toNotBe`, `toNotMatch`, and `toNotContain` have been deprecated and will be removed in a future release. Please change your specs to use `not.toEqual`, `not.toBe`, `not.toMatch`, and `not.toContain` respectively._
 
