@@ -6,7 +6,7 @@ Jasmine has several built-in matchers.  Here are a few:
 >
 >`expect(x).toMatch(pattern);` compares `x` to string or regular expression `pattern` and passes if they match
 >
->`expect(x).toBeDefined();` passes if x is not `undefined`
+>`expect(x).toBeDefined();` passes if `x` is not `undefined`
 >
 >`expect(x).toBeUndefined();` passes if `x` is `undefined`
 >
