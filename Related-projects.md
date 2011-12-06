@@ -90,3 +90,6 @@
 
 [js-imagediff](https://github.com/HumbleSoftware/js-imagediff)
 > JavaScript imagediff utility providing matchers for testing Canvas and other imagey objects.
+
+[objectDiff.js](https://github.com/NV/objectDiff.js)
+> toEqualProperties and toEqualOwnProperties matchers that show nice diff when they fail.
