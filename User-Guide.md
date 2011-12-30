@@ -3,7 +3,7 @@
 ## For JavaScript-only projects:
 
 1. Get the latest standalone release from the [downloads page](http://pivotal.github.com/jasmine/download.html).
-1. Copy lib/jasmine-core/example/SpecRunner.html from this repo and modify script links to your own spec and src files.
+1. Copy [lib/jasmine-core/example/SpecRunner.html](https://github.com/pivotal/jasmine/blob/master/lib/jasmine-core/example/SpecRunner.html) from this repo and modify script links to your own spec and src files.
 1. Open `SpecRunner.html` in your favorite browser.
 
 ## Other distributions:
