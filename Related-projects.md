@@ -49,8 +49,14 @@
 [jasmine-tmbundle](http://github.com/pivotal/jasmine-tmbundle)
 > A TextMate bundle for the Jasmine JavaScript BDD Framework.
 
+[jasmine-coffeescript-tmbundle](https://github.com/groupme/jasmine-coffeescript-tmbundle)
+> A TextMate bundle for writing Jasmine tests in CoffeeScript.
+
 [jasmine-webos](http://pivotal.github.com/jasmine-webos/)
 > Jasmine webOS allows you to use Jasmine to test-drive Palm&reg; webOS&trade; applications. Currently works with Mojo applications only.
+
+[evergreen](https://github.com/jnicklas/evergreen)
+> A Ruby gem for integrating Jasmine tests into Rails applications (with CoffeeScript support, requires, HTML fixtures, etc.)
 
 [jazz_money](http://github.com/pivotalexperimental/jazz_money)
 > Run your Jasmine specs without a browser.
