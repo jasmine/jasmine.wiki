@@ -99,3 +99,6 @@
 
 [objectDiff.js](https://github.com/NV/objectDiff.js)
 > toEqualProperties and toEqualOwnProperties matchers that show nice diff when they fail.
+
+[jasmine-signals](https://github.com/AdamNowotny/jasmine-signals)
+> simplifies writing specs for components using [JS-Signals](http://millermedeiros.github.com/js-signals/).
