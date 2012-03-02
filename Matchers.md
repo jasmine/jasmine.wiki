@@ -55,3 +55,5 @@ beforeEach(function() {
   });
 });
 ```
+
+To customize the failure message, see instructions in [this discussion](https://github.com/pivotal/jasmine/issues/79).
