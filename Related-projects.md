@@ -1,104 +1,113 @@
 # Related Projects
 
-----
+&nbsp;
 
-[jasmine-ajax](http://github.com/pivotal/jasmine-ajax)
-> AJAX mocking for Jasmine.
+## Custom runners and integration with frameworks
 
-[jasmine-dom](https://github.com/jeffwatkins/jasmine-dom)
-> This add-on provides a set of custom matchers for working with DOM nodes and an API for handling HTML fixtures in your spec.
+#### [jasmine-node](http://github.com/mhevery/jasmine-node)
+Makes Jasmine available in node.js.
 
-[jasmine-iphone](http://github.com/pivotal/jasmine-iphone)
-> Use Jasmine to drive your iPhone UI Automation tests.
+#### [jasmine-runner](http://github.com/jamescarr/jasmine-tool)
+Node.js based alternative to ruby jasmine gem. Provides a commandline runner and features autospec capabilities with growl notification.
 
-[jasmine-jstd-adapter](http://github.com/ibolmo/jasmine-jstd-adapter)
-> Jasmine adapter for JsTestDriver.
+#### [evergreen](https://github.com/jnicklas/evergreen)
+A Ruby gem for integrating Jasmine tests into Rails applications (with CoffeeScript support, requires, HTML fixtures, etc.)
 
-[jasmine-jquery](http://github.com/velesin/jasmine-jquery)
-> jasmine-jquery provides extensions for Jasmine to support the jQuery framework and an API for handling HTML fixtures in your specs.
+#### [jasmine-headless-webkit](https://github.com/johnbintz/jasmine-headless-webkit)
+Run Jasmine tests headless in a QtWebKit widget.
 
-[jasmine-prototype](http://github.com/bencates/jasmine-prototype)
-> jasmine-prototype is a rewrite of jasmine-jquery to support Prototype projects
+#### [qasmine](http://github.com/tart/qasmine)
+Qt application to run jasmine specs from command line for headless junkies.
 
-[EnvJasmine](https://github.com/trevmex/EnvJasmine)
-> A headless, self-contained tool for running jasmine tests on the command line, in Maven, Rails, or anything else. Tested and working in Windows, Mac, Solaris, and Linux.
+#### [Webr](http://github.com/thatdutchguy/webr)
+Headless javascript testing using jasmine, v8, jsdom and node-htmlparser.
 
-[EnvJasmine-Maven-Example](https://github.com/trevmex/EnvJasmine-Maven-Example)
-> An example of how to use EnvJasmine in a Maven build process.
+#### [jazz_money](http://github.com/pivotalexperimental/jazz_money)
+Run your Jasmine specs from Ruby without a browser using EnvJS.
 
-[EnvJasmine-Rails3-Example](https://github.com/trevmex/EnvJasmine-Rails3-Example)
-> An example of how to use EnvJasmine in a Rails 3 app.
+#### [EnvJasmine](https://github.com/trevmex/EnvJasmine)
+A headless, self-contained tool for running jasmine tests on the command line, in Maven, Rails, or anything else. Tested and working in Windows, Mac, Solaris, and Linux.
 
-[jasmine-maven-plugin](http://github.com/searls/jasmine-maven-plugin)
-> A Maven Plugin for processing JavaScript sources, specs, and executing Jasmine.
+* [EnvJasmine-Maven-Example](https://github.com/trevmex/EnvJasmine-Maven-Example) - an example of how to use EnvJasmine in a Maven build process
+* [EnvJasmine-Rails3-Example](https://github.com/trevmex/EnvJasmine-Rails3-Example) - an example of how to use EnvJasmine in a Rails 3 app
 
-[jasmine-node](http://github.com/mhevery/jasmine-node)
-> Makes Jasmine available in node.js.
+#### [guard-jasmine](https://github.com/netzpirat/guard-jasmine)
+Guard::Jasmine automatically tests your Jasmine specs when files are modified.
 
-[jasmine-reporters](http://github.com/larrymyers/jasmine-reporters)
-> A collection of jasmine.Reporter classes that can be used with Jasmine.
+#### [guard-jasmine-headless-webkit](https://github.com/guard/guard-jasmine-headless-webkit)
+Use Guard with jasmine-headless-webkit.
+
+#### [jasmine-reporters](http://github.com/larrymyers/jasmine-reporters)
+A collection of `jasmine.Reporter` classes that can be used with Jasmine.
+
+#### [jasmine-maven-plugin](http://github.com/searls/jasmine-maven-plugin)
+A Maven Plugin for processing JavaScript sources, specs, and executing Jasmine.
+
+#### [jasmine-jstd-adapter](http://github.com/ibolmo/jasmine-jstd-adapter)
+Jasmine adapter for JsTestDriver.
+
+#### [mootools-runner](http://github.com/mootools/mootools-runner)
+The MooTools Specs runner uses Jasmine as a UnitTest-Library; it is possible to run specs via the browser, via JSTestDriver and via NodeJS.
+
+#### [jasmine-iphone](http://github.com/pivotal/jasmine-iphone)
+Use Jasmine to drive your iPhone UI Automation tests.
+
+#### [jasmine-webos](http://pivotal.github.com/jasmine-webos/)
+Jasmine webOS allows you to use Jasmine to test-drive Palm&reg; webOS&trade; applications. Currently works with Mojo applications only.
+
+#### [jasmine-haxe](https://github.com/rjanicek/jasmine-haxe)
+haXe bindings for Jasmine.
 
 
-[jasmine-runner](http://github.com/jamescarr/jasmine-tool)
-> Node.js based alternative to ruby jasmine gem. Provides a commandline runner and features autospec capabilities with growl notification.
+## Stubbing and mocking
+
+#### [jasmine-ajax](http://github.com/pivotal/jasmine-ajax)
+AJAX mocking for Jasmine.
+
+#### [jasmine-sinon](https://github.com/froots/jasmine-sinon)
+Plugin providing custom matchers for the [Sinon.JS](http://sinonjs.org/) spying, stubbing and mocking library.
 
 
-[Jasmine Species](http://rudylattae.github.com/jasmine-species/) [[repo](https://github.com/rudylattae/jasmine-species)]
-> Provides extended BDD grammar and reporting for Jasmine. It allows for constructs like "Feature -> Scenario",  "Given -> When -> Then" and other useful BDD styles.
+## Custom matchers and other helpers
 
-[jasmine-tmbundle](http://github.com/pivotal/jasmine-tmbundle)
-> A TextMate bundle for the Jasmine JavaScript BDD Framework.
+#### [jasmine-jquery](http://github.com/velesin/jasmine-jquery)
+jasmine-jquery provides extensions for Jasmine to support the jQuery framework and an API for handling HTML fixtures in your specs.
 
-[jasmine-coffeescript-tmbundle](https://github.com/groupme/jasmine-coffeescript-tmbundle)
-> A TextMate bundle for writing Jasmine tests in CoffeeScript.
+#### [jasmine-prototype](http://github.com/bencates/jasmine-prototype)
+jasmine-prototype is a rewrite of jasmine-jquery to support Prototype projects
 
-[jasmine-webos](http://pivotal.github.com/jasmine-webos/)
-> Jasmine webOS allows you to use Jasmine to test-drive Palm&reg; webOS&trade; applications. Currently works with Mojo applications only.
+#### [jasmine-dom](https://github.com/jeffwatkins/jasmine-dom)
+This add-on provides a set of custom matchers for working with DOM nodes and an API for handling HTML fixtures in your spec.
 
-[evergreen](https://github.com/jnicklas/evergreen)
-> A Ruby gem for integrating Jasmine tests into Rails applications (with CoffeeScript support, requires, HTML fixtures, etc.)
+#### [Jasmine Species](http://rudylattae.github.com/jasmine-species/) [[repo](https://github.com/rudylattae/jasmine-species)]
+Provides extended BDD grammar and reporting for Jasmine. It allows for constructs like "Feature -> Scenario",  "Given -> When -> Then" and other useful BDD styles.
 
-[jazz_money](http://github.com/pivotalexperimental/jazz_money)
-> Run your Jasmine specs without a browser.
+#### [objectDiff.js](https://github.com/NV/objectDiff.js)
+`toEqualProperties` and `toEqualOwnProperties` matchers that show nice diff when they fail.
 
-[mootools-runner](http://github.com/mootools/mootools-runner)
-> The MooTools Specs runner uses Jasmine as a UnitTest-Library; it is possible to run specs via the browser, via JSTestDriver and via NodeJS.
+#### [js-imagediff](https://github.com/HumbleSoftware/js-imagediff)
+JavaScript imagediff utility providing matchers for testing Canvas and other imagey objects.
 
-[Webr](http://github.com/thatdutchguy/webr)
-> Headless javascript testing using jasmine, v8, jsdom and node-htmlparser.
+#### [jasmine-signals](https://github.com/AdamNowotny/jasmine-signals)
+Simplifies writing specs for components using [JS-Signals](http://millermedeiros.github.com/js-signals/).
 
-[vim snippets](http://www.vim.org/scripts/script.php?script_id=3249)
-> A set of Vim snipMate snippets for Jasmine
 
-[vim plugin](https://github.com/claco/jasmine.vim)
-> Plugin for vim to combine snippets, fileType, javascript+jasmine syntax and eventually running specs.
+## Editor support
 
-[jasmine-sinon](https://github.com/froots/jasmine-sinon)
-> Plugin providing custom matchers for the [Sinon.JS](http://sinonjs.org/) spying, stubbing and mocking library.
+#### [jasmine-tmbundle](http://github.com/pivotal/jasmine-tmbundle)
+A TextMate bundle for the Jasmine JavaScript BDD Framework.
 
-[jasmine-headless-webkit](https://github.com/johnbintz/jasmine-headless-webkit)
-> Run Jasmine tests headless in a QtWebKit widget.
+#### [jasmine-coffeescript-tmbundle](https://github.com/groupme/jasmine-coffeescript-tmbundle)
+A TextMate bundle for writing Jasmine tests in CoffeeScript.
 
-[qasmine](http://github.com/tart/qasmine)
-> Qt application to run jasmine specs from command line for headless junkies.
+#### [vim snippets](http://www.vim.org/scripts/script.php?script_id=3249)
+A set of Vim snipMate snippets for Jasmine.
 
-[jasmine-haxe](https://github.com/rjanicek/jasmine-haxe)
-> haXe bindings for Jasmine.
+#### [vim plugin](https://github.com/claco/jasmine.vim)
+Plugin for vim to combine snippets, fileType, javascript+jasmine syntax and eventually running specs.
 
-[jasmine-flex](https://github.com/BrianGenisio/jasmine-flex)
-> A port of Jasmine to ActionScript for use in Flex/Flash applications.
 
-[guard-jasmine](https://github.com/netzpirat/guard-jasmine)
-> Guard::Jasmine automatically tests your Jasmine specs when files are modified.
+## Ports
 
-[guard-jasmine-headless-webkit](https://github.com/guard/guard-jasmine-headless-webkit)
-> Use Guard with jasmine-headless-webkit.
-
-[js-imagediff](https://github.com/HumbleSoftware/js-imagediff)
-> JavaScript imagediff utility providing matchers for testing Canvas and other imagey objects.
-
-[objectDiff.js](https://github.com/NV/objectDiff.js)
-> toEqualProperties and toEqualOwnProperties matchers that show nice diff when they fail.
-
-[jasmine-signals](https://github.com/AdamNowotny/jasmine-signals)
-> simplifies writing specs for components using [JS-Signals](http://millermedeiros.github.com/js-signals/).
+#### [jasmine-flex](https://github.com/BrianGenisio/jasmine-flex)
+A port of Jasmine to ActionScript for use in Flex/Flash applications.
