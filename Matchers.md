@@ -56,4 +56,21 @@ beforeEach(function() {
 });
 ```
 
-To customize the failure message, see instructions in [this discussion](https://github.com/pivotal/jasmine/issues/79).
+To customize the failure message, inside the matching function assign `this.message` to be a function returning the desired message:
+
+
+```javascript
+beforeEach(function() {
+  this.addMatchers({
+
+    toBeLessThan: function(expected) {
+      var actual = this.actual;
+      this.message = function () {
+        return "Expected " + actual + " to be less than " + expected;
+      }
+      return this.actual < expected;
+    }
+
+  });
+});
+```
