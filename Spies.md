@@ -132,6 +132,10 @@ Spies can be trained to respond in a variety of ways when invoked:
 
 `spyOn(x, 'method').andCallFake(function)`: calls passed function when spy is called
 
+Spies can also be retrained after first being invoked:
+
+`spyOn(x, 'method').andReturn(value1); ... ; x.method.andReturn(value2)`: changes the value returned by `x.method()`
+
 Spies have some useful properties:
 
 `callCount`: returns number of times spy was called
