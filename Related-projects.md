@@ -64,6 +64,9 @@ haXe bindings for Jasmine.
 #### [jasmine-ajax](http://github.com/pivotal/jasmine-ajax)
 AJAX mocking for Jasmine.
 
+#### [jasmine-stealth](https://github.com/searls/jasmine-stealth)
+Extensions for the built-in test spies, additional matchers etc.
+
 #### [jasmine-sinon](https://github.com/froots/jasmine-sinon)
 Plugin providing custom matchers for the [Sinon.JS](http://sinonjs.org/) spying, stubbing and mocking library.
 
