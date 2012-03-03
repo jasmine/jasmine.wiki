@@ -65,10 +65,12 @@ beforeEach(function() {
 
     toBeLessThan: function(expected) {
       var actual = this.actual;
+
       this.message = function () {
         return "Expected " + actual + " to be less than " + expected;
       }
-      return this.actual < expected;
+
+      return actual < expected;
     }
 
   });
