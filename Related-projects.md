@@ -10,8 +10,11 @@ Makes Jasmine available in node.js.
 #### [jasmine-runner](http://github.com/jamescarr/jasmine-tool)
 Node.js based alternative to ruby jasmine gem. Provides a commandline runner and features autospec capabilities with growl notification.
 
+#### [jasminerice](https://github.com/bradphelan/jasminerice)
+Integrates Jasmine tests with Rails 3.1 pipeline (with Coffeescript support, fixtures etc.)
+
 #### [evergreen](https://github.com/jnicklas/evergreen)
-A Ruby gem for integrating Jasmine tests into Rails applications (with CoffeeScript support, requires, HTML fixtures, etc.)
+A Ruby gem for integrating Jasmine tests into Rails applications (with CoffeeScript support, requires, HTML fixtures, etc.). Works with older versions of Rails too.
 
 #### [jasmine-headless-webkit](https://github.com/johnbintz/jasmine-headless-webkit)
 Run Jasmine tests headless in a QtWebKit widget.
@@ -70,6 +73,8 @@ Extensions for the built-in test spies, additional matchers etc.
 #### [jasmine-sinon](https://github.com/froots/jasmine-sinon)
 Plugin providing custom matchers for the [Sinon.JS](http://sinonjs.org/) spying, stubbing and mocking library.
 
+#### [mockjax](https://github.com/appendto/jquery-mockjax)
+Mocks AJAX requests using an interface similar to $.ajax. Not technically Jasmine-related, but very easy to integrate and use.
 
 ## Custom matchers and other helpers
 
