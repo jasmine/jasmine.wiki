@@ -2,11 +2,7 @@ You may be thinking, "That's all very nice, but what's this about asynchronous t
 
 Well, say you need to make a call that is asynchronous - an AJAX API, event callback, or some other JavaScript library.  That is, the call returns immediately, yet you want to make expectations 'at some point in the future' after some magic happens in the background.
 
-Jasmine allows you to do this with `it(function(done))`,  `runs()`, `waits()` and `waitsFor()`.
-
-## it(function(done))
-
-The easiest way to create an asynchronous test is to accept a done() callback when defining the test. In your test, call done() to let Jasmine know your test is finished. Jasmine will wait until the done() callback is called, or timeout and fail the test if not.
+Jasmine allows you to do this with `runs()`, `waits()` and `waitsFor()`.
 
 ```javascript
 it('should be a test', function (done) {
