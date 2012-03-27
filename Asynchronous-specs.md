@@ -4,19 +4,6 @@ Well, say you need to make a call that is asynchronous - an AJAX API, event call
 
 Jasmine allows you to do this with `runs()`, `waits()` and `waitsFor()`.
 
-```javascript
-it('should be a test', function (done) {
-
-  setTimeout(function() {
-
-    expect(1).toEqual(1);
-    done();
-
-  }, 250);
-
-});
-```
-
 ## runs(function)
 
 `runs()` blocks by themselves simply run as if they were called directly. The following snippets of code provide similar results:
