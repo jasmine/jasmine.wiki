@@ -2,6 +2,7 @@ To use Jasmine with a simple project, just clone the Jasmine core repo. Edit the
 
 * add your source files as separate `<script>` tags before the Jasmine files to the head element
 * add your spec files as separate `<script>` tags after the Jasmine files to the head element
+* All paths pointing to lib/jasmine-jasmine-1.1.0.rc1, if any, should point to the parent directory. E.g.: lib/jasmine-1.1.0.rc1/jasmine.js should point to ../jasmine.js
 
 Point your favorite browser to the `SpecRunner.html` file and reload to run your specs.
 
