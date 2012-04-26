@@ -105,3 +105,9 @@ An interactive demo for learning javascript by fixing failing tests. We needed s
 Flite is a cloud-based ad platform that enables marketers to deliver ads people love. Our platform allows advertisers, agencies, and publishers to create, serve, and measure ads that are as dynamic as the Web.
 
 **web**: [http://www.flite.com] 
+
+## Viadeo
+
+Viadeo is a professional social network with over 40 million members. Viadeo is used by those who want to increase their business opportunities, enhance their visibility & online reputation and manage and develop their network of professional contacts.
+
+**web**: [http://www.viadeo.com] 
