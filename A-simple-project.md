@@ -9,4 +9,3 @@ Point your favorite browser to the `SpecRunner.html` file and reload to run your
 As you add new files to your project, make sure to add source and spec `<script>` tags.
 
 If you get tired of managing your files manually check out how to use Jasmine in [[A Ruby Project]] (or a project that doesn't mind having Ruby around).
-test
