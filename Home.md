@@ -1,4 +1,4 @@
-[[http://pivotal.github.com/jasmine/images/jasmine_logo.png]]
+![Jasmine logo](http://pivotal.github.com/jasmine/images/jasmine_logo.png)
 
 ## BDD for your JavaScript
 
