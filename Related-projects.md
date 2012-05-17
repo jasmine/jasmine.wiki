@@ -81,6 +81,9 @@ Mocks AJAX requests using an interface similar to $.ajax. Not technically Jasmin
 #### [jasmine-jquery](http://github.com/velesin/jasmine-jquery)
 jasmine-jquery provides extensions for Jasmine to support the jQuery framework and an API for handling HTML fixtures in your specs.
 
+#### [jasmine-fixture](https://github.com/searls/jasmine-fixture)
+jasmine-fixture provides an HTML fixture API to populate DOM elements via CSS selectors, with the intention of providing the same level of expressiveness to DOM manipulation as jQuery brings to DOM searching
+
 #### [jasmine-prototype](http://github.com/bencates/jasmine-prototype)
 jasmine-prototype is a rewrite of jasmine-jquery to support Prototype projects
 
@@ -89,6 +92,9 @@ This add-on provides a set of custom matchers for working with DOM nodes and an 
 
 #### [Jasmine Species](http://rudylattae.github.com/jasmine-species/) [[repo](https://github.com/rudylattae/jasmine-species)]
 Provides extended BDD grammar and reporting for Jasmine. It allows for constructs like "Feature -> Scenario",  "Given -> When -> Then" and other useful BDD styles.
+
+#### [jasmine-given](https://github.com/searls/jasmine-given)
+jasmine-given provides `Given`-`When`-`Then` aliases for constructing tests. It has a few additional features, all keeping with the overall intent of increasing the clarity and information density of your Jasmine specs.
 
 #### [objectDiff.js](https://github.com/NV/objectDiff.js)
 `toEqualProperties` and `toEqualOwnProperties` matchers that show nice diff when they fail.
