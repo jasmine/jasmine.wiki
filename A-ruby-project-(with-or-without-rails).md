@@ -11,7 +11,7 @@ gem "jasmine"
 Then update your gems, add example specs to your project, and run them:
 ```sh
 $ bundle install
-$ bundle exec rails generate jasmine
+$ bundle exec rails generate jasmine:install
 ```
 
 Better Rails 3/RSpec 2 support is on master, but has not yet been released.
