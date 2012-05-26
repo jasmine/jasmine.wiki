@@ -28,8 +28,7 @@ What's Here:
   * [[Asynchronous Specs]]
 * How to use Jasmine with:
   * [[A simple project]]
-  * [[A Ruby project]]
-  * [[A Rails project]] 
+  * [[A ruby project (with or without rails)]]
   * [[Spider Monkey]]
   * [Node.js](https://github.com/mhevery/jasmine-node)
   * [JSTestDriver](https://github.com/ibolmo/jasmine-jstd-adapter)
