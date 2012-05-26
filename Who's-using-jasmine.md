@@ -2,6 +2,13 @@
 
 Using Jasmine in your project? Let the world know about it here. Please include a website and source (if you can share it) to help educate others.
 
+## Ajile
+
+Advanced JavaScript Importing & Loading Extension enables namespace creation and on-demand script loading in browser-based JavaScript environments.
+
+**web**: [http://ajile.net/tests/jasmine/](http://ajile.net/tests/jasmine/)
+| **source**: [http://github.com/iskitz/ajile](https://github.com/iskitz/ajile/tree/master/qa/tests)
+
 ## Count it Down
 
 This is my entry in the 10K Apart Challenge. It is a countdown clock. Enter a clock title and an end date and time and
@@ -36,15 +43,48 @@ We're using Jasmine at EaselTV for some JS/HTML based TV apps.
 
 **web**: [http://easeltv.com/](http://easeltv.com/)
 
+## End to End JavaScript with Node.js and HTML5 by Sal Mangano
+
+A new O'Reilly book in the works that demonstrates the construction of a multi-player poker game entirely in JavaScript and HTML5. Jasmine is used throughout as both a specification language and unit testing framework. 
+
+## Flite
+
+Flite is a cloud-based ad platform that enables marketers to deliver ads people love. Our platform allows advertisers, agencies, and publishers to create, serve, and measure ads that are as dynamic as the Web.
+
+**web**: [http://www.flite.com] 
+
+## Javascript Koans
+
+An interactive demo for learning javascript by fixing failing tests. We needed something easy for novice programmers to get up and running with so having a web based runner was the ideal. Having a decent stack trace information was also essential. Finally, being able to customize the look of the runner for the purposes of the tutorial was a really nice added bonus!
+
+**javascript**: [https://github.com/mrdavidlaing/javascript-koans](https://github.com/mrdavidlaing/javascript-koans) | **jquery** [https://github.com/stevehorn/jquery-koans](https://github.com/stevehorn/jquery-koans) 
+
 ## Maptini
 
 Real time collaborative mind mapping for Web, iPhone, & iPad.  The web version is all html5 + javascript.
 
 **web**: [http://maptini.com/](http://maptini.com/)
 
+## Nokia OVI maps API
+
+We are using Jasmine for basic unit testing our API.
+**web**: [http://api.maps.ovi.com/](http:/api.maps.ovi.com/)
+
+## Trollbridge Armours
+
+A javascript/svg game created during an 48hrs hacking contest with enough time to write ~90 specs to ensure the various actors of the game behave accordingly.
+
+**web**: [http://trollbridge-armours.ananasblau.com/](http://trollbridge-armours.ananasblau.com/) | **source**: [https://github.com/TomK32/Trollbridge-Armours](https://github.com/TomK32/Trollbridge-Armours)
+
 ## VerticalResponse
 
 **web**: [http://www.verticalresponse.com/](http://www.verticalresponse.com/)
+
+## Viadeo
+
+Viadeo is a professional social network with over 40 million members. Viadeo is used by those who want to increase their business opportunities, enhance their visibility & online reputation and manage and develop their network of professional contacts.
+
+**web**: [http://www.viadeo.com] 
 
 ## Weplay
 
@@ -78,36 +118,3 @@ Improved uploader tool for Wikimedia Commons.
 **web**: [http://wikimedia.org/](http://wikimedia.org/)
 | **source**: [http://svn.wikimedia.org/svnroot/mediawiki/trunk/extensions/UploadWizard/test/](http://svn.wikimedia.org/svnroot/mediawiki/trunk/extensions/UploadWizard/test/)
 
-
-## Nokia OVI maps API
-
-We are using Jasmine for basic unit testing our API.
-**web**: [http://api.maps.ovi.com/](http:/api.maps.ovi.com/)
-
-## Trollbridge Armours
-
-A javascript/svg game created during an 48hrs hacking contest with enough time to write ~90 specs to ensure the various actors of the game behave accordingly.
-
-**web**: [http://trollbridge-armours.ananasblau.com/](http://trollbridge-armours.ananasblau.com/) | **source**: [https://github.com/TomK32/Trollbridge-Armours](https://github.com/TomK32/Trollbridge-Armours)
-
-## End to End JavaScript with Node.js and HTML5 by Sal Mangano
-
-A new O'Reilly book in the works that demonstrates the construction of a multi-player poker game entirely in JavaScript and HTML5. Jasmine is used throughout as both a specification language and unit testing framework. 
-
-## Javascript Koans
-
-An interactive demo for learning javascript by fixing failing tests. We needed something easy for novice programmers to get up and running with so having a web based runner was the ideal. Having a decent stack trace information was also essential. Finally, being able to customize the look of the runner for the purposes of the tutorial was a really nice added bonus!
-
-**javascript**: [https://github.com/mrdavidlaing/javascript-koans](https://github.com/mrdavidlaing/javascript-koans) | **jquery** [https://github.com/stevehorn/jquery-koans](https://github.com/stevehorn/jquery-koans) 
-
-## Flite
-
-Flite is a cloud-based ad platform that enables marketers to deliver ads people love. Our platform allows advertisers, agencies, and publishers to create, serve, and measure ads that are as dynamic as the Web.
-
-**web**: [http://www.flite.com] 
-
-## Viadeo
-
-Viadeo is a professional social network with over 40 million members. Viadeo is used by those who want to increase their business opportunities, enhance their visibility & online reputation and manage and develop their network of professional contacts.
-
-**web**: [http://www.viadeo.com] 
