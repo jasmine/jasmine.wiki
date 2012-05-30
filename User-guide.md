@@ -2,7 +2,7 @@
 
 ## For JavaScript-only projects:
 
-1. Get the latest standalone release from the [downloads page](http://pivotal.github.com/jasmine/download.html).
+1. Get the latest standalone release from the [downloads page](http://pivotal.github.com/jasmine/#section-Downloads).
 1. Open `SpecRunner.html` in your favorite browser.
 
 ## Other distributions:
