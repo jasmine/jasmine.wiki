@@ -15,7 +15,7 @@ describe("Jasmine", function() {
 
 What's Here:
 
-* [[Download|http://pivotal.github.com/jasmine/download.html]]
+* [[Download|https://github.com/pivotal/jasmine/downloads]]
 * [[Release Notes]]
 * [[Try Jasmine out in your browser|http://tryjasmine.com/]]
 * Jasmine Documentation
