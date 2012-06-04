@@ -32,6 +32,7 @@ What's Here:
   * [[Spider Monkey]]
   * [Node.js](https://github.com/mhevery/jasmine-node)
   * [JSTestDriver](https://github.com/ibolmo/jasmine-jstd-adapter)
+  * [Scala (with sbt)](https://github.com/guardian/sbt-jasmine-plugin)
   * [Java (with Maven)](http://searls.github.com/jasmine-maven-plugin)
   * [Django](https://github.com/Fandekasp/django-jasmine)
   * [BPM](https://github.com/GutenYe/bpm-jasmine)
