@@ -76,6 +76,9 @@ Plugin providing custom matchers for the [Sinon.JS](http://sinonjs.org/) spying,
 #### [mockjax](https://github.com/appendto/jquery-mockjax)
 Mocks AJAX requests using an interface similar to $.ajax. Not technically Jasmine-related, but very easy to integrate and use.
 
+#### [jQuery.ajaxMock](https://github.com/martinkr/jQuery.ajaxMock)
+jQuery.ajaxMock is a tiny yet powerful mocking plugin for jQuery 1.5+. Preserves all jQuery-specific events such as ajaxBeforeSend, ajaxComplete etc.) Not technically Jasmine-related, but very easy to integrate and use.
+
 ## Custom matchers and other helpers
 
 #### [jasmine-jquery](http://github.com/velesin/jasmine-jquery)
