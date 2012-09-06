@@ -61,6 +61,9 @@ Jasmine webOS allows you to use Jasmine to test-drive Palm&reg; webOS&trade; app
 #### [jasmine-haxe](https://github.com/rjanicek/jasmine-haxe)
 haXe bindings for Jasmine.
 
+#### [jasmine-spec-extractor](https://github.com/mark-rushakoff/jasmine-spec-extractor)
+Script to extract topmost describe spec in a Jasmine spec file.  Includes example on how to use that script to launch your browser against a Jasmine server and immediately run focused specs - great for a shortcut in your IDE.
+
 
 ## Stubbing and mocking
 
