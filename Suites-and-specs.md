@@ -43,7 +43,7 @@ Suites are executed in the order in which `describe()` calls are made, usually i
 
 ```javascript
 describe('Calculator', function () {
-  var counter = 0
+  var counter = 0;
 
   it('can add a number', function () {
     counter = counter + 2;   // counter was 0 before
