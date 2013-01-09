@@ -38,6 +38,7 @@ What's Here:
   * [Django](https://github.com/Aquasys/django-jasmine)
   * [BPM](https://github.com/GutenYe/bpm-jasmine)
   * [.NET](http://lostechies.com/josharnold/2012/02/25/running-jasmine-specs-in-dotnet-with-serenity)
+  * [Perl](https://metacpan.org/module/Test::WWW::Jasmine)
 * [API Documentation](http://pivotal.github.com/jasmine/jsdoc/index.html)
 * [[Contributor's Guide]]
 * [[Related Projects]]
