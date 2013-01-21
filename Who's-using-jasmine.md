@@ -53,6 +53,12 @@ Flite is a cloud-based ad platform that enables marketers to deliver ads people 
 
 **web**: [http://www.flite.com] 
 
+## InEx Finance
+
+An online personal finance software with enhanced money management tools. We are using Jasmine for testing our project's html5 web version (UI developed using Backbone.Marionette) and the Android application (based on Rhomobile). Around 800 tests have been developed to ensure an error-free project performance.
+
+**web**: [www.inexfinance.com](https://www.inexfinance.com)
+
 ## Javascript Koans
 
 An interactive demo for learning javascript by fixing failing tests. We needed something easy for novice programmers to get up and running with so having a web based runner was the ideal. Having a decent stack trace information was also essential. Finally, being able to customize the look of the runner for the purposes of the tutorial was a really nice added bonus!
