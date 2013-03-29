@@ -35,7 +35,7 @@ What's Here:
   * [BPM](https://github.com/GutenYe/bpm-jasmine)
   * [.NET](http://lostechies.com/josharnold/2012/02/25/running-jasmine-specs-in-dotnet-with-serenity) also [Nuget Package](http://nuget.org/packages/JasmineTest/)
   * [Perl](https://metacpan.org/module/Test::WWW::Jasmine)
-* [[Contributor's Guide]]
+* [Contributor's Guide](https://github.com/pivotal/jasmine/blob/master/Contribute.markdown)
 * [[Related Projects]]
 * [[Who's Using Jasmine]]
 
