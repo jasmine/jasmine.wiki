@@ -19,13 +19,8 @@ What's Here:
 * [[Release Notes]]
 * [[Try Jasmine out in your browser|http://tryjasmine.com/]]
 * Jasmine Documentation
-  * [[User Guide]]
   * [[Why Another JavaScript Testing Framework? | Background]]
-  * [[Suites and specs]]
-  * [[Matchers]]
-  * [[Before and After]]
-  * [[Spies]]
-  * [[Asynchronous Specs]]
+  * [Introduction](http://pivotal.github.com/jasmine/) - covers Jasmine 1.3.x
 * How to use Jasmine with:
   * [[A simple project]]
   * [[A Ruby project (with or without Rails)]]
@@ -40,7 +35,6 @@ What's Here:
   * [BPM](https://github.com/GutenYe/bpm-jasmine)
   * [.NET](http://lostechies.com/josharnold/2012/02/25/running-jasmine-specs-in-dotnet-with-serenity) also [Nuget Package](http://nuget.org/packages/JasmineTest/)
   * [Perl](https://metacpan.org/module/Test::WWW::Jasmine)
-* [API Documentation](http://pivotal.github.com/jasmine/jsdoc/index.html)
 * [[Contributor's Guide]]
 * [[Related Projects]]
 * [[Who's Using Jasmine]]
