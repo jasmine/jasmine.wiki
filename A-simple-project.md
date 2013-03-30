@@ -1,4 +1,4 @@
-To use Jasmine with a simple project, just clone the Jasmine core repo. Edit the [SpecRunner.html](https://github.com/pivotal/jasmine/blob/master/lib/jasmine-core/example/SpecRunner.html) file (located in lib/jasmine-core/example/):
+To use Jasmine with a simple project, just clone the Jasmine core repo. Edit the [SpecRunner.html](https://github.com/pivotal/jasmine/blob/master/lib/jasmine-core/example/SpecRunner.html) file (located in the root of your jasmine download):
 
 * add your source files as separate `<script>` tags before the Jasmine files to the head element
 * add your spec files as separate `<script>` tags after the Jasmine files to the head element
