@@ -56,7 +56,7 @@ beforeEach(function() {
 });
 ```
 
-To customize the failure message, inside the matching function assign `this.message` to be a function returning the desired message. Use this.isNot to make the message correct in the negative case:
+To customize the failure message, inside the matching function assign `this.message` to be a function returning the desired message. Use `this.isNot` to make the message correct in the negative case:
 
 
 ```javascript
