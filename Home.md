@@ -1,3 +1,5 @@
+### The Wiki pages are deprecated! Please check [jasmine.github.io](http://jasmine.github.io) for documentation.
+
 ![Jasmine logo](http://pivotal.github.com/jasmine/images/jasmine_logo.png)
 
 ## BDD for your JavaScript
