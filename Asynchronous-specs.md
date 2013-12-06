@@ -125,7 +125,7 @@ describe('Spreadsheet', function() {
 
     waitsFor(function() {
       return spreadsheet.calculationIsComplete();
-    }, "Spreadsheet calculation never completed", 10000);
+    }, "the spreadsheet calculation to complete", 10000);
 
     runs(function () {
       expect(spreadsheet.total).toEqual(123456);
