@@ -1,6 +1,6 @@
 This doesn't actually work, just some ideas:
 
-<pre>
+```javascript
 describe("Person", function() {
   var person;
 
@@ -21,15 +21,14 @@ describe("Person", function() {
     when("gender is female and age is child", function() { expect(person.honorific).toEqual("Miss"); });
   });
 });
-</pre>
-
-h3. Stubbing
+```
+### Stubbing
 
 An idea for stubbing.. In my case, there are some tests that are browser specific, so it's nice to see what might not be tested in a given browser.  This allows you to use 'stub' instead of 'it', but it also indicates that no assertions were made in a given test (so using stub is completely optional).
 
 I just put these in my spec_helper.js file, and most of it is reliant on the TrivialReporter bit, so it's a little brittle.. it would be super nice if this was added fully as a base level feature.  In ci (ruby_jasmine) it simply outputs "- stubbed", and doesn't indicate anything further, but only when 'stub' is used in place of 'it'.
 
-<pre>
+```javascript
 jasmine.TrivialReporter.prototype.reportSpecResults = function(spec) {
   var results = spec.results();
   var status = results.passed() ? 'passed' : 'failed';
@@ -89,4 +88,4 @@ jasmine.Spec.prototype.stub = function (e) {
   var expectationResult = new jasmine.MessageResult('- stubbed');
   this.results_.addResult(expectationResult);
 };
-</pre>
+```
