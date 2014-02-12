@@ -34,14 +34,20 @@ Every matcher's criteria can be inverted by prepending `.not`:
 
 We've provided a small set of matchers that cover many common situations. However, we recommend that you write custom matchers when you want to assert a more specific sort of expectation. Custom matchers help to document the intent of your specs, and can help to remove code duplication in your specs.
 
-It's extremely easy to create new matchers for your app. A matcher function receives the actual value as `this.actual`, and zero or more arguments may be passed in the function call. The function should return `true` if the actual value passes the matcher's requirements, and `false` if it does not.
+It's easy to add new matchers for your app. A matcher function receives the actual value as a parameter, and zero or more additional arguments may be passed in the function call. The function should return on object with a `pass` attribute set to `true` if the actual value passes the matcher's requirements, and `false` if it does not. The matcher function should be set as the `compare` property of an object returned by an enclosing function.
 
 Here's the definition of `toBeLessThan()`:
 
 ```javascript
-toBeLessThan: function(expected) {
-  return this.actual < expected;
-};
+toBeLessThan: function() {
+  return {
+    compare: function(actual, expected) {
+      return {
+        pass: actual < expected
+      };
+    }
+  };
+}
 ```
 
 To add the matcher to your suite, call `this.addMatchers()` from within a `before` or `it` block. Call it with an object mapping matcher name to function:
@@ -49,31 +55,40 @@ To add the matcher to your suite, call `this.addMatchers()` from within a `befor
 ```javascript
 beforeEach(function() {
   this.addMatchers({
-    toBeLessThan: function(expected) {
-      return this.actual < expected;
+    toBeExponentiallyLessThan: function() {
+      return {
+        compare: function(actual, expected, scaleFactor) {
+          return {
+            pass: actual < (expected / (10 || scaleFactor))
+          };
+        }
+      };
     }
   });
 });
 ```
-
-To customize the failure message, inside the matching function assign `this.message` to be a function returning the desired message. Use `this.isNot` to make the message correct in the negative case:
+The default failure message is `Expected [actual.toString()] [matcher name converted from camel-case to space-separated] [values of additional parameters]`. To customize the success/failure messages, inside the matching function assign a `message` property on the returned object:
 
 
 ```javascript
 beforeEach(function() {
   this.addMatchers({
 
-    toBeLessThan: function(expected) {
-      var actual = this.actual;
-      var notText = this.isNot ? " not" : "";
-
-      this.message = function () {
-        return "Expected " + actual + notText + " to be less than " + expected;
-      }
-
-      return actual < expected;
+    toBeExponentiallyLessThan: function() {
+      return {
+        compare: function(actual, expected, scaleFactor) {
+          var result = {
+            pass: actual < (expected / (10 || scaleFactor))
+          };
+          if (result.pass) {
+            result.message = actual + ' is exponentially less than ' + expected;
+          } else {
+            result.message = actual + ' is not exponentially less than ' + expected;
+          }
+          return result;
+        }
+      };
     }
-
   });
 });
 ```
