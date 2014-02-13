@@ -50,11 +50,11 @@ toBeLessThan: function() {
 }
 ```
 
-To add the matcher to your suite, call `this.addMatchers()` from within a `before` or `it` block. Call it with an object mapping matcher name to function:
+To add the matcher to your suite, call `jasmine.addMatchers()` from within a `before` or `it` block. Call it with an object mapping matcher name to function:
 
 ```javascript
 beforeEach(function() {
-  this.addMatchers({
+  jasmine.addMatchers({
     toBeExponentiallyLessThan: function() {
       return {
         compare: function(actual, expected, scaleFactor) {
@@ -72,7 +72,7 @@ The default failure message is `Expected [actual.toString()] [matcher name conve
 
 ```javascript
 beforeEach(function() {
-  this.addMatchers({
+  jasmine.addMatchers({
 
     toBeExponentiallyLessThan: function() {
       return {
