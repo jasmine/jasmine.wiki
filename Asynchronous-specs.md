@@ -4,6 +4,8 @@ Well, say you need to make a call that is asynchronous - an AJAX API, event call
 
 Jasmine allows you to do this with `runs()`, `waits()` and `waitsFor()`.
 
+**Note:** Jasmine 2.0 has removed `runs()`, `waits()` and `waitsFor()` from the library.  `done()` should be used instead: [Jasmine 2.0 asynchronous support](http://jasmine.github.io/2.0/introduction.html#section-Asynchronous_Support).
+
 ## runs(function)
 
 `runs()` blocks by themselves simply run as if they were called directly. The following snippets of code provide similar results:
