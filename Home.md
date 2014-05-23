@@ -27,7 +27,7 @@ What's Here:
   * [[A simple project]]
   * [[A Ruby project (with or without Rails)]]
   * [[Spider Monkey]]
-  * [Node.js](https://github.com/mhevery/jasmine-node)
+  * Node.js - [jasmine-node](https://github.com/mhevery/jasmine-node) or [jasmine-npm](https://github.com/pivotal/jasmine-npm)
   * [JSTestDriver](https://github.com/ibolmo/jasmine-jstd-adapter)
   * [JSTestDriver + requirejs](https://github.com/codeviking/jasmintd-scaffold)
   * [Buster.JS](https://github.com/mattfysh/jasmine-buster)
