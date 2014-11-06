@@ -18,7 +18,7 @@ describe("Jasmine", function() {
 What's Here:
 
 * [[Download|https://github.com/pivotal/jasmine/tree/master/dist]]
-* [[Release Notes]]
+* [Release Notes](https://github.com/pivotal/jasmine/tree/master/release_notes)
 * [[Try Jasmine out in your browser|http://tryjasmine.com/]]
 * Jasmine Documentation
   * [[Why Another JavaScript Testing Framework? | Background]]
