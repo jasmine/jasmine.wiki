@@ -17,17 +17,17 @@ describe("Jasmine", function() {
 
 What's Here:
 
-* [[Download|https://github.com/pivotal/jasmine/tree/master/dist]]
-* [Release Notes](https://github.com/pivotal/jasmine/tree/master/release_notes)
+* [[Download|https://github.com/jasmine/jasmine/release]]
+* [Release Notes](https://github.com/jasmine/jasmine/tree/master/release_notes)
 * [[Try Jasmine out in your browser|http://tryjasmine.com/]]
 * Jasmine Documentation
   * [[Why Another JavaScript Testing Framework? | Background]]
-  * [Introduction](http://pivotal.github.com/jasmine/) - covers Jasmine 1.3.x
+  * [Introduction](http://jasmine.github.com)
 * How to use Jasmine with:
   * [[A simple project]]
   * [[A Ruby project (with or without Rails)]]
   * [[Spider Monkey]]
-  * Node.js - [jasmine-node](https://github.com/mhevery/jasmine-node) or [jasmine-npm](https://github.com/pivotal/jasmine-npm)
+  * Node.js - [jasmine-npm](https://github.com/pivotal/jasmine-npm)
   * [JSTestDriver](https://github.com/ibolmo/jasmine-jstd-adapter)
   * [JSTestDriver + requirejs](https://github.com/codeviking/jasmintd-scaffold)
   * [Buster.JS](https://github.com/mattfysh/jasmine-buster)
