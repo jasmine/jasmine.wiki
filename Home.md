@@ -19,7 +19,6 @@ What's Here:
 
 * [[Download|https://github.com/jasmine/jasmine/release]]
 * [Release Notes](https://github.com/jasmine/jasmine/tree/master/release_notes)
-* [[Try Jasmine out in your browser|http://tryjasmine.com/]]
 * Jasmine Documentation
   * [[Why Another JavaScript Testing Framework? | Background]]
   * [Introduction](http://jasmine.github.com)
