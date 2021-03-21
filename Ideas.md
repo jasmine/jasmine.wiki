@@ -1,3 +1,6 @@
+### The Wiki pages are deprecated! Please check [jasmine.github.io](http://jasmine.github.io) for documentation.
+
+
 This doesn't actually work, just some ideas:
 
 ```javascript
