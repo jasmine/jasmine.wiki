@@ -1,3 +1,6 @@
+### The Wiki pages are deprecated! Please check [jasmine.github.io](http://jasmine.github.io) for documentation.
+
+
 # Who's Using Jasmine?
 
 Using Jasmine in your project? Let the world know about it here. Please include a website and source (if you can share it) to help educate others.
