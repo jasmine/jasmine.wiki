@@ -1,3 +1,5 @@
+### The Wiki pages are deprecated! Please check [jasmine.github.io](http://jasmine.github.io) for documentation.
+
 # Using Jasmine in a Ruby Web Project
 
 ## For Rails 3 Projects
