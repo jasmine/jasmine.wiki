@@ -1,3 +1,6 @@
+### The Wiki pages are deprecated! Jasmine now provides the same functionality as many of these tools. Please check [jasmine.github.io](http://jasmine.github.io) for documentation.
+
+
 # Related Projects
 
 &nbsp;
