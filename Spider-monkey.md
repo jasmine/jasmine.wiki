@@ -1,3 +1,5 @@
+### The Wiki pages are deprecated! Please check [jasmine.github.io](http://jasmine.github.io) for documentation.
+
 # jasmine on Spider Monkey (Memo)
 
 * downloaded a Env.js (http://www.envjs.com/).
