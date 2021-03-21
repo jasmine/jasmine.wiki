@@ -1,3 +1,6 @@
+### The Wiki pages are deprecated! Please check [jasmine.github.io](http://jasmine.github.io) for documentation.
+
+
 # Why Another JavaScript TDD/BDD Framework?
 
 There are some great JavaScript testing frameworks out there already, so why did we write another?
