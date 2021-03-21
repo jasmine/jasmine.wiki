@@ -1,3 +1,5 @@
+### The Wiki pages are deprecated! Please check [jasmine.github.io](http://jasmine.github.io) for documentation.
+
 To use Jasmine with a simple project, download the standalone distribution for the desired version of Jasmine from [the jasmine releases page](https://github.com/jasmine/jasmine/releases). Edit the SpecRunner.html file (located in the root of your jasmine standalone download):
 
 * add your source files as separate `<script>` tags before the Jasmine files to the head element
