@@ -1,3 +1,5 @@
+### The Wiki pages are deprecated! Please check [jasmine.github.io](http://jasmine.github.io) for documentation on using Jasmine, and [the contributor's guide](https://github.com/jasmine/jasmine/blob/main/.github/CONTRIBUTING.md) for information on how to contribute.
+
 # Quick Start
 
 ## For JavaScript-only projects:
